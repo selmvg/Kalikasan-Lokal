@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application">
+    <sys_app_application action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category display_value="">Custom Applications</category>
+        <description>service platform that lets citizens report an environmental issue</description>
+        <device_type>browser</device_type>
+        <hint>service platform that lets citizens report an environmental issue</hint>
+        <name/>
+        <order/>
+        <roles>x_1812072_kalokal.user</roles>
+        <sys_class_name>sys_app_application</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 04:05:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ed1bc80883d03210b18d9630ceaad308</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Kalikasan Lokal 2</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Kalikasan Lokal 2" source="x_1812072_kalokal">c6aa0c8483d03210b18d9630ceaad3e3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Kalikasan Lokal 2">c6aa0c8483d03210b18d9630ceaad3e3</sys_scope>
+        <sys_update_name>sys_app_application_ed1bc80883d03210b18d9630ceaad308</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 04:05:16</sys_updated_on>
+        <title>Kalikasan Lokal 2</title>
+        <view_name/>
+    </sys_app_application>
+</record_update>
