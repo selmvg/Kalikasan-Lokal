@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 04:04:26</sys_created_on>
+        <sys_id>95eacc0883d03210b18d9630ceaad328</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1812072_kalokal_environmental_reports.x_1812072_kalokal.user</sys_name>
+        <sys_package display_value="Kalikasan Lokal 2" source="x_1812072_kalokal">c6aa0c8483d03210b18d9630ceaad3e3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Kalikasan Lokal 2">c6aa0c8483d03210b18d9630ceaad3e3</sys_scope>
+        <sys_security_acl display_value="x_1812072_kalokal_environmental_reports">91eacc0883d03210b18d9630ceaad325</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_95eacc0883d03210b18d9630ceaad328</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 04:04:26</sys_updated_on>
+        <sys_user_role display_value="x_1812072_kalokal.user" name="x_1812072_kalokal.user">73aaccc483d03210b18d9630ceaad3f5</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

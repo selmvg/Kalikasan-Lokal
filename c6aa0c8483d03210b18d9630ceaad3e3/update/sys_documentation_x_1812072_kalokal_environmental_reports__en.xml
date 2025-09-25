@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="Environmental Reports" language="en" table="x_1812072_kalokal_environmental_reports">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>Environmental Reports</label>
+            <language>en</language>
+            <name>x_1812072_kalokal_environmental_reports</name>
+            <plural>Environmental Reports</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-09-25 04:04:24</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Environmental Reports</sys_name>
+            <sys_package display_value="Kalikasan Lokal 2" source="x_1812072_kalokal">c6aa0c8483d03210b18d9630ceaad3e3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Kalikasan Lokal 2">c6aa0c8483d03210b18d9630ceaad3e3</sys_scope>
+            <sys_update_name>sys_documentation_x_1812072_kalokal_environmental_reports__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-09-25 04:04:24</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

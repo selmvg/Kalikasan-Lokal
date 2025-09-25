@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="34ea8c0883d03210b18d9630ceaad318" label="Environmental Reports" max_length="40" name="x_1812072_kalokal_environmental_reports" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Illegal Garbage Burning in Tisa" max_length="40" name="illegal_garbage_burning_in_tisa" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Illegal Dumping in Guadalupe River" max_length="40" name="illegal_dumping_in_guadalupe_river" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Clogged Canal near Colon St." max_length="40" name="clogged_canal_near_colon_st" type="string"/>
+    </element>
+</database>

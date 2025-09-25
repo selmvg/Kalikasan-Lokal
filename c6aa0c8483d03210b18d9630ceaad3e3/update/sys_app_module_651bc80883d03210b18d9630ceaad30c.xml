@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Kalikasan Lokal 2">ed1bc80883d03210b18d9630ceaad308</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>SEPARATOR</link_type>
+        <map_page/>
+        <mobile_title>Environmental Reports</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name/>
+        <order>1</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-25 04:05:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>651bc80883d03210b18d9630ceaad30c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Environmental Reports</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Kalikasan Lokal 2" source="x_1812072_kalokal">c6aa0c8483d03210b18d9630ceaad3e3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Kalikasan Lokal 2">c6aa0c8483d03210b18d9630ceaad3e3</sys_scope>
+        <sys_update_name>sys_app_module_651bc80883d03210b18d9630ceaad30c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-25 04:05:16</sys_updated_on>
+        <timeline_page/>
+        <title>Environmental Reports</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>
